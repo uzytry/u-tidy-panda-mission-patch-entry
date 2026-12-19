@@ -1,8 +1,8 @@
 # Night Shift Operator: Retro-Futuristic Mission Patch
 
-[![make.fun](https://img.shields.io/badge/make.fun-Night%20Shift%20Operator-orange)](https://make.fun/c/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
-[![gate](https://img.shields.io/badge/gate-1024%C3%971024%20PNG%20%E2%89%A41MiB-blue)](https://make.fun/c/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.svg)](https://make.fun/c/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/uzytry/u-tidy-panda-mission-patch-entry/rank.svg)](https://make.fun/c/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/uzytry/u-tidy-panda-mission-patch-entry/reward.svg)](https://make.fun/c/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
 
 ![Night Shift Operator mission patch](entry.png)
 

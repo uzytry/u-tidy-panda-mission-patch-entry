@@ -18,10 +18,10 @@ const PNG_SIGNATURE = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
 
 const here = dirname(fileURLToPath(import.meta.url));
 const source = join(here, "entry.png");
-const outputDir = process.env.OUTPUT_DIR ?? "/output";
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || process.env.OUTPUT_DIR || "/output";
 const destination = join(outputDir, "entry.png");
 
-function fail(message: string): never {
+function fail(message) {
   console.error(`entry validation failed: ${message}`);
   process.exit(1);
 }
